@@ -104,7 +104,8 @@ char *parsing(int nums[], char **mode, char **argv, int argc, int *result)
 
     if (!parse_numbers(nums, argv))
         return ("The number parameters are not correct");
-
+    if (nums[0] <= 1)
+        return ("The number of coders must be more than one");
     if (!parse_text(argv, mode))
         return ("The mode (fifo, edf) is not well specified");
 
