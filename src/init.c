@@ -57,3 +57,22 @@ void data_to_dongles(t_dongle *dongles, int num_dongles)
         i++;
     } 
 }
+
+
+int init_structures(t_config config, t_coder **coders, t_dongle **dongles)
+{
+    *coders = malloc(sizeof(t_coder) * config.number_of_coders);
+    if (!*coders)
+        return (0);
+    data_to_coders(*coders, config.number_of_coders);
+    *dongles = malloc(sizeof(t_dongle) * config.number_of_coders);
+    if (!*dongles)
+    {
+        free(*coders);
+        return (0);
+    }
+
+    data_to_dongles(*dongles, config.number_of_coders);
+    printf("Todas las estructuras inicializadas y creadas");
+    return (1);
+}
