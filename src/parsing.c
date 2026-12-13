@@ -1,8 +1,6 @@
 
 #include "codexion.h"
-#include <stdio.h>
-#include <string.h>
-#include <limits.h>
+
 
 /*
 checks if the parameter is a truly number integer.
@@ -111,18 +109,5 @@ char *parsing(int nums[], char **mode, char **argv, int argc, int *result)
 
     *result = 1;
     return ("The parameters are saved");
-}
-
-int main(int argc, char **argv)
-{
-    char *mode;
-    int nums[7];
-    int result_parsing = 0;
-
-    printf("%s\n", parsing(nums, &mode, argv, argc, &result_parsing));
-    if (!result_parsing)
-        return (1);
-    printf("%s", "son buenos los parametros, continuamos");
-    return (0);
 }
 
