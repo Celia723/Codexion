@@ -45,5 +45,6 @@ void data_to_tconfig(t_config *config, int *nums, char *mode);
 int parse_to_tconfig(int argc, char **argv, t_config *config);
 void data_to_coders(t_coder *coders, int num_of_coders);
 void data_to_dongles(t_dongle *dongles, int num_dongles);
+int init_structures(t_config config, t_coder **coders, t_dongle **dongles);
 
 #endif
