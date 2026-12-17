@@ -73,6 +73,6 @@ int init_structures(t_config config, t_coder **coders, t_dongle **dongles)
     }
 
     data_to_dongles(*dongles, config.number_of_coders);
-    printf("Todas las estructuras inicializadas y creadas");
+    printf("Todas las estructuras inicializadas y creadas\n");
     return (1);
 }
